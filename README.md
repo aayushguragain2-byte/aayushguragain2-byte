@@ -255,7 +255,6 @@ A personal finance web app to organise financial records, track income and expen
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=aayushguragain2-byte&show_icons=true&bg_color=0d1117&border_color=00D4AA&border_radius=8&title_color=00D4AA&icon_color=8B5CF6&text_color=e2e8f0&hide_border=false" alt="Aayush Guragain GitHub Stats" />
 <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=aayushguragain2-byte&background=0d1117&border=8B5CF6&border_radius=8&stroke=38BDF8&ring=38BDF8&fire=F59E0B&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=00D4AA&sideLabels=94a3b8&dates=94a3b8&hide_border=false" alt="Aayush Guragain GitHub Streak" />
 
 <br/><br/>
