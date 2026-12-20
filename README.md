@@ -27,7 +27,6 @@ I am Aayush Guragain, a Bachelor of Information Technology student in Kathmandu,
 <table>
   <tr>
     <th align="left" width="33%"><img src="https://img.shields.io/badge/RIGHT%20NOW-00D4AA?style=flat-square&labelColor=0d1117" alt="Right now" /></th>
-    <th align="left" width="33%"><img src="https://img.shields.io/badge/I%20CAN%20BUILD-38BDF8?style=flat-square&labelColor=0d1117" alt="I can build" /></th>
     <th align="left" width="34%"><img src="https://img.shields.io/badge/I%20WORK%20WITH-8B5CF6?style=flat-square&labelColor=0d1117" alt="I work with" /></th>
   </tr>
   <tr>
