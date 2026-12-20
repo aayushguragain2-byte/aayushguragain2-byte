@@ -151,9 +151,6 @@ A personal finance web app to organise financial records, track income and expen
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
         <img src="https://img.shields.io/badge/SQL-0284C7?style=flat-square" alt="SQL" />
       </p>
-      <a href="https://github.com/aayushguragain2-byte/YOUR-NEWS-REPO">
-        <img src="https://img.shields.io/badge/View%20Repo-News%20Flask%20App-38BDF8?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=38BDF8" alt="News Flask Web App Repository" />
-      </a>
     </td>
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/HARDWARE%20%26%20IOT-8B5CF6?style=flat-square&labelColor=0d1117" alt="Hardware and IoT" />
@@ -164,8 +161,6 @@ A personal finance web app to organise financial records, track income and expen
         <img src="https://img.shields.io/badge/Microcontroller-00979D?style=flat-square" alt="Microcontroller" />
         <img src="https://img.shields.io/badge/Electronics-F59E0B?style=flat-square" alt="Electronics" />
       </p>
-      <a href="https://github.com/aayushguragain2-byte/YOUR-IOT-REPO">
-        <img src="https://img.shields.io/badge/View%20Repo-Memory%20Game%20%28IoT%29-8B5CF6?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=8B5CF6" alt="Memory Game IoT Repository" />
       </a>
     </td>
   </tr>
