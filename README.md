@@ -133,7 +133,7 @@ A personal finance web app to organise financial records, track income and expen
 
 <br/>
 
-<a href="https://github.com/aayushguragain2-byte/YOUR-CLEARLEDGER-REPO">
+<a href="https://github.com/aayushguragain2-byte/Expense-Tracker">
   <img src="https://img.shields.io/badge/Explore%20Repository-ClearLedger-00D4AA?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=00D4AA" alt="ClearLedger Repository" />
 </a>
 
