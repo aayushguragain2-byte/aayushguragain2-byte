@@ -261,11 +261,6 @@ A personal finance web app to organise financial records, track income and expen
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aayushguragain2-byte&bg_color=0d1117&border_color=38BDF8&color=e2e8f0&line=00D4AA&point=8B5CF6&area=true&area_color=00D4AA&title_color=38BDF8&hide_border=false&custom_title=Contribution%20Activity" alt="Aayush Guragain GitHub Activity Graph" />
-
-</div>
-
-<br/>
 
 ## Let's Connect
 
