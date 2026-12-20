@@ -3,8 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,35:302b63,70:0e7490,100:00d4aa&height=220&section=header&text=Aayush%20Guragain&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Developer%20%C2%B7%20QA%20Explorer%20%C2%B7%20Video%20Editor&descSize=19&descColor=38BDF8&descAlignY=60&animation=fadeIn" alt="Aayush Guragain Header Banner" />
 
 <a href="https://github.com/aayushguragain2-byte">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=580&height=42&lines=I+build+full-stack+web+apps;I+write+Python+and+test+it;I+edit+news+videos+for+a+live+channel;I+design+promotional+visuals" alt="Typing Animation" />
-</a>
+
 
 <br/>
 
