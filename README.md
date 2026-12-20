@@ -34,9 +34,6 @@ I am Aayush Guragain, a Bachelor of Information Technology student in Kathmandu,
       Studying BIT (5th semester) at Texas College of Management &amp; IT, sharpening Python skills, exploring QA and software testing, and producing digital news content at Rato Surya.
     </td>
     <td valign="top">
-      Full-stack web applications with authentication and admin dashboards, Flask-based content platforms, microcontroller IoT prototypes, and polished video and photo assets for digital publishing.
-    </td>
-    <td valign="top">
       Python, TypeScript, JavaScript, Java, SQL, React, Flask, Express, Tailwind CSS, SQLite, Vite, Git, GitHub, Adobe Premiere Pro, and Adobe Photoshop.
     </td>
   </tr>
