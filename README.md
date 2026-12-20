@@ -1,293 +1,261 @@
-<!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Aayush%20Guragain&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Python%20Developer%20%C2%B7%20QA%20Explorer%20%C2%B7%20Video%20Editor&descSize=18&descAlignY=60&animation=fadeIn" alt="Aayush Guragain" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Aayush%20Guragain&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Developer%20%C2%B7%20QA%20Explorer%20%C2%B7%20Video%20Editor&descSize=18&descColor=00D4AA&descAlignY=58&animation=fadeIn" alt="Aayush Guragain Header Banner" />
 
 <a href="https://github.com/aayushguragain2-byte">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00D4AA&center=true&vCenter=true&width=640&lines=I+build+full-stack+web+apps;I+write+Python+and+test+it;I+edit+news+videos+for+a+live+channel;I+design+promotional+visuals" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1100&color=00D4AA&center=true&vCenter=true&width=560&height=38&lines=I+build+full-stack+web+apps;I+write+Python+and+test+it;I+edit+news+videos+for+a+live+channel;I+design+promotional+visuals" alt="Typing Animation" />
 </a>
 
 <br/>
 
-![Location](https://img.shields.io/badge/Kathmandu,_Nepal-0f2027?style=flat-square&logo=googlemaps&logoColor=00D4AA)
-![Education](https://img.shields.io/badge/BIT_·_5th_Semester-0f2027?style=flat-square&logo=academia&logoColor=00D4AA)
-![Views](https://komarev.com/ghpvc/?username=aayushguragain2-byte&label=Profile+Views&color=00D4AA&style=flat-square)
+<img src="https://img.shields.io/badge/Location-Kathmandu%2C%20Nepal-00D4AA?style=flat-square&labelColor=0d1117" alt="Location: Kathmandu, Nepal" />
+<img src="https://img.shields.io/badge/Education-BIT%20%C2%B7%205th%20Semester-00D4AA?style=flat-square&labelColor=0d1117" alt="Education: BIT 5th Semester" />
+<img src="https://komarev.com/ghpvc/?username=aayushguragain2-byte&label=Profile+Views&color=00D4AA&labelColor=0d1117&style=flat-square" alt="Profile Views" />
 
 </div>
 
 <br/>
 
-<!-- ═══════════════ ABOUT ═══════════════ -->
 ## About
 
-I'm a **Bachelor of Information Technology** student at **Texas College of Management & IT**, working where **engineering meets creativity**. I ship full-stack projects with Python, Flask and React, and I produce video and visual content for a live news publication.
+I am Aayush Guragain, a Bachelor of Information Technology student in Kathmandu, Nepal, focused on Python development while exploring QA and software testing. Alongside software development, I edit news videos and create promotional visuals for a live news publication.
 
 <table>
-<tr>
-<td width="33%" valign="top">
-
-**Right now**
-- Editing video at **Rato Surya**
-- Building **ClearLedger**, a full-stack finance tracker
-- Deepening **Python** and **QA / testing**
-
-</td>
-<td width="34%" valign="top">
-
-**I can build**
-- Full-stack web apps (React, Flask, Express)
-- Dashboards & admin panels with role-based access
-- REST APIs with JWT authentication
-- IoT projects with microcontrollers
-- Promotional videos & visuals
-
-</td>
-<td width="33%" valign="top">
-
-**I work with**
-- Python, TypeScript, JavaScript, Java, SQL
-- React, Flask, Express, Tailwind CSS
-- SQLite, Git & GitHub
-- Premiere Pro & Photoshop
-
-</td>
-</tr>
+  <tr>
+    <th align="left" width="33%">Right now</th>
+    <th align="left" width="33%">I can build</th>
+    <th align="left" width="34%">I work with</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      Studying BIT (5th semester) at Texas College of Management &amp; IT, sharpening Python skills, exploring QA and software testing, and producing digital news content at Rato Surya.
+    </td>
+    <td valign="top">
+      Full-stack web applications with authentication and admin dashboards, Flask-based content platforms, microcontroller IoT prototypes, and polished video and photo assets for digital publishing.
+    </td>
+    <td valign="top">
+      Python, TypeScript, JavaScript, Java, SQL, React, Flask, Express, Tailwind CSS, SQLite, Vite, Git, GitHub, Adobe Premiere Pro, and Adobe Photoshop.
+    </td>
+  </tr>
 </table>
 
 <br/>
 
-<!-- ═══════════════ EXPERIENCE ═══════════════ -->
 ## Experience
 
-<table>
-<tr>
-<td>
+**Video Editor & Digital Content Assistant** — *Rato Surya (News Publishing)*
 
-### Video Editor & Digital Content Assistant
-**Rato Surya** · News Publishing
-
-- Cut and polish news videos in **Adobe Premiere Pro**: highlights, reaction clips, transitions, text, logos and audio
-- Review raw footage and pick out the moments that matter
-- Design promotional visuals and edit photos in **Adobe Photoshop**
-- Prepare publish-ready content for **Facebook, YouTube and the official website**
-
-</td>
-</tr>
-</table>
+- Edit news videos in Adobe Premiere Pro: highlights, reaction clips, transitions, text, logos, audio
+- Review raw footage and identify important moments
+- Design promotional visuals and edit photos in Adobe Photoshop
+- Prepare content for Facebook, YouTube and the official website
 
 <br/>
 
-<!-- ═══════════════ PROJECTS ═══════════════ -->
 ## Featured Projects
 
 ### ClearLedger: Personal Finance & Expense Tracker
 
-> A full-stack web app that helps users organise their finances: track income and expenses, monitor their balance, and stay on top of monthly budgets, all from one dashboard.
+A personal finance web app to organise financial records, track income and expenses, monitor balance and manage monthly budgets, with a central dashboard.
 
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/React%2019-0f2027?style=flat-square&logo=react&logoColor=00D4AA" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-0f2027?style=flat-square&logo=typescript&logoColor=00D4AA" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-0f2027?style=flat-square&logo=nodedotjs&logoColor=00D4AA" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-0f2027?style=flat-square&logo=express&logoColor=00D4AA" alt="Express.js" />
+  <img src="https://img.shields.io/badge/SQLite-0f2027?style=flat-square&logo=sqlite&logoColor=00D4AA" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-0f2027?style=flat-square&logo=tailwindcss&logoColor=00D4AA" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-0f2027?style=flat-square&logo=vite&logoColor=00D4AA" alt="Vite" />
+  <img src="https://img.shields.io/badge/JWT-0f2027?style=flat-square&logo=jsonwebtokens&logoColor=00D4AA" alt="JWT" />
+</p>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-**Authentication**
-- Registration & login
-- Secure password hashing
-- JWT-based sessions
-- Protected routes
-
-**Income & Expenses**
-- Add, edit and delete transactions
-- Categories, descriptions and dates
-
-**Dashboard**
-- Total income, expenses and net balance
-- Savings rate
-- Recent transactions
-- Monthly cash-flow analysis
-
-</td>
-<td width="50%" valign="top">
-
-**Budgets**
-- Monthly spending limits
-- Per-category budgets
-- Usage and remaining amount tracking
-
-**Transactions**
-- Full history with search & filter
-- Sorting
-- **CSV export**
-
-**Extras**
-- Multi-country & currency settings
-- Category-wise spending analysis
-- Admin dashboard & user management
-- Financial statistics
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Authentication</strong><br/>
+      Registration and login, secure password hashing, JWT sessions, protected routes.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Income &amp; Expenses</strong><br/>
+      Add, edit, delete transactions; categories, descriptions, dates.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Dashboard</strong><br/>
+      Total income, total expenses, net balance, savings rate, recent transactions, monthly cash flow.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Budgets</strong><br/>
+      Monthly spending limits, per-category budgets, usage and remaining amount.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Transactions</strong><br/>
+      History, search and filter, sorting, CSV export.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Extras</strong><br/>
+      Multiple country and currency settings, category-wise spending analysis, admin dashboard, user management, financial statistics.
+    </td>
+  </tr>
 </table>
 
 <details>
-<summary><b>Tech stack in detail</b></summary>
+<summary><strong>View Full Tech Stack</strong></summary>
+
 <br/>
 
-| Technology | Purpose |
-|---|---|
-| **React 19** | Frontend user interface |
-| **TypeScript** | Type-safe development |
-| **Node.js** | Backend runtime |
-| **Express.js** | Backend API framework |
-| **SQLite** | Relational database |
-| **Tailwind CSS** | UI styling |
-| **Vite** | Development & build tool |
-| **Lucide React** | Icons |
-| **Motion** | UI animations |
-| **JWT** | Authentication sessions |
-| **Git & GitHub** | Version control |
+| Layer | Technologies |
+| :--- | :--- |
+| Frontend | React 19 (UI), TypeScript, Tailwind CSS, Vite, Lucide React (icons), Motion (animations) |
+| Backend | Node.js, Express.js, JWT |
+| Database | SQLite |
+| Version Control | Git & GitHub |
 
 </details>
 
-**[View repository →](https://github.com/aayushguragain2-byte/YOUR-CLEARLEDGER-REPO)**
-
 <br/>
 
-### More projects
+<a href="https://github.com/aayushguragain2-byte/YOUR-CLEARLEDGER-REPO">
+  <img src="https://img.shields.io/badge/Repository-ClearLedger-00D4AA?style=flat-square&labelColor=0d1117&logo=github&logoColor=00D4AA" alt="ClearLedger Repository" />
+</a>
+
+<br/><br/>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-#### News Flask Web App
-
-A full news platform with an **admin panel** to create, update and delete articles, plus **role-based access** for users and admins.
-
-`Python` `Flask` `JavaScript` `SQL`
-
-**[View repository →](https://github.com/aayushguragain2-byte/YOUR-NEWS-REPO)**
-
-</td>
-<td width="50%" valign="top">
-
-#### Memory Game (IoT)
-
-An interactive memory game built from **LEDs, buttons, a display module and a microcontroller**. I programmed the game logic and tested the user interaction.
-
-`C/C++` `Microcontroller` `Electronics`
-
-**[View repository →](https://github.com/aayushguragain2-byte/YOUR-IOT-REPO)**
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>News Flask Web App</h3>
+      <p>A news platform with an admin panel to create, update and delete articles, plus role-based access for users and admins.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-0f2027?style=flat-square&logo=python&logoColor=00D4AA" alt="Python" />
+        <img src="https://img.shields.io/badge/Flask-0f2027?style=flat-square&logo=flask&logoColor=00D4AA" alt="Flask" />
+        <img src="https://img.shields.io/badge/JavaScript-0f2027?style=flat-square&logo=javascript&logoColor=00D4AA" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/SQL-0f2027?style=flat-square" alt="SQL" />
+      </p>
+      <a href="https://github.com/aayushguragain2-byte/YOUR-NEWS-REPO">
+        <img src="https://img.shields.io/badge/Repository-News%20Flask%20App-00D4AA?style=flat-square&labelColor=0d1117&logo=github&logoColor=00D4AA" alt="News Flask Web App Repository" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Memory Game (IoT)</h3>
+      <p>An interactive memory game using LEDs, buttons, a display module and a microcontroller. I programmed the game logic and tested the user interaction.</p>
+      <p>
+        <img src="https://img.shields.io/static/v1?style=flat-square&label=&message=C%2FC%2B%2B&color=0f2027" alt="C/C++" />
+        <img src="https://img.shields.io/badge/Microcontroller-0f2027?style=flat-square" alt="Microcontroller" />
+        <img src="https://img.shields.io/badge/Electronics-0f2027?style=flat-square" alt="Electronics" />
+      </p>
+      <a href="https://github.com/aayushguragain2-byte/YOUR-IOT-REPO">
+        <img src="https://img.shields.io/badge/Repository-Memory%20Game%20(IoT)-00D4AA?style=flat-square&labelColor=0d1117&logo=github&logoColor=00D4AA" alt="Memory Game IoT Repository" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 <br/>
 
-<!-- ═══════════════ SKILLS ═══════════════ -->
 ## Skills
 
 <table>
-<tr>
-<td width="140"><b>Languages</b></td>
-<td>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td><b>Web</b></td>
-<td>
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td><b>Data & Tools</b></td>
-<td>
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td><b>Creative</b></td>
-<td>
-
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td><b>Soft skills</b></td>
-<td>Communication · Presentation · Attention to detail · Teamwork · Quick learner · Open to feedback</td>
-</tr>
+  <tr>
+    <th align="left" width="160">Category</th>
+    <th align="left">Skills</th>
+  </tr>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-0f2027?style=flat-square&logo=python&logoColor=00D4AA" alt="Python" />
+      <img src="https://img.shields.io/badge/TypeScript-0f2027?style=flat-square&logo=typescript&logoColor=00D4AA" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-0f2027?style=flat-square&logo=javascript&logoColor=00D4AA" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Java-0f2027?style=flat-square" alt="Java" />
+      <img src="https://img.shields.io/badge/SQL-0f2027?style=flat-square" alt="SQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Web</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-0f2027?style=flat-square&logo=react&logoColor=00D4AA" alt="React" />
+      <img src="https://img.shields.io/badge/Flask-0f2027?style=flat-square&logo=flask&logoColor=00D4AA" alt="Flask" />
+      <img src="https://img.shields.io/badge/Express-0f2027?style=flat-square&logo=express&logoColor=00D4AA" alt="Express" />
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-0f2027?style=flat-square&logo=tailwindcss&logoColor=00D4AA" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/HTML-0f2027?style=flat-square&logo=html5&logoColor=00D4AA" alt="HTML" />
+      <img src="https://img.shields.io/badge/CSS-0f2027?style=flat-square" alt="CSS" />
+      <img src="https://img.shields.io/badge/WordPress-0f2027?style=flat-square&logo=wordpress&logoColor=00D4AA" alt="WordPress" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Data &amp; Tools</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/SQLite-0f2027?style=flat-square&logo=sqlite&logoColor=00D4AA" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Vite-0f2027?style=flat-square&logo=vite&logoColor=00D4AA" alt="Vite" />
+      <img src="https://img.shields.io/badge/Git-0f2027?style=flat-square&logo=git&logoColor=00D4AA" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-0f2027?style=flat-square&logo=github&logoColor=00D4AA" alt="GitHub" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Creative</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-0f2027?style=flat-square" alt="Adobe Premiere Pro" />
+      <img src="https://img.shields.io/badge/Adobe%20Photoshop-0f2027?style=flat-square" alt="Adobe Photoshop" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Soft skills</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Communication-0f2027?style=flat-square" alt="Communication" />
+      <img src="https://img.shields.io/badge/Presentation-0f2027?style=flat-square" alt="Presentation" />
+      <img src="https://img.shields.io/badge/Attention%20to%20detail-0f2027?style=flat-square" alt="Attention to detail" />
+      <img src="https://img.shields.io/badge/Teamwork-0f2027?style=flat-square" alt="Teamwork" />
+      <img src="https://img.shields.io/badge/Quick%20learner-0f2027?style=flat-square" alt="Quick learner" />
+      <img src="https://img.shields.io/badge/Open%20to%20feedback-0f2027?style=flat-square" alt="Open to feedback" />
+    </td>
+  </tr>
 </table>
 
 <br/>
 
-<!-- ═══════════════ EDUCATION ═══════════════ -->
 ## Education
 
-| | | |
-|---|---|---|
-| **Bachelor of Information Technology** | Texas College of Management & IT | `2024 – 2028` · 5th semester |
-| **+2** | Reliance International Academy | GPA **3.70** (A+) |
-| **SEE** | Reliance International Academy | GPA **3.33** (A) |
+| Program | Institution | Period | Status / Grade |
+| :--- | :--- | :--- | :--- |
+| **Bachelor of Information Technology** | Texas College of Management & IT | 2024 - 2028 | 5th Semester |
+| **+2** | Reliance International Academy | — | GPA 3.70 (A+) |
+| **SEE** | Reliance International Academy | — | GPA 3.33 (A) |
 
-<sub>Coursework: Web Technology · DBMS · System Analysis & Design · Data Structures & Algorithms · Java · Artificial Intelligence · IoT/Robotics</sub>
+**Coursework:** Web Technology · DBMS · System Analysis and Design · Data Structures & Algorithms · Java · Artificial Intelligence · IoT/Robotics
 
 <br/>
 
-<!-- ═══════════════ STATS ═══════════════ -->
 ## GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aayushguragain2-byte&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D4AA&icon_color=00D4AA" alt="Stats" />
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=aayushguragain2-byte&theme=tokyonight&hide_border=true&background=0d1117&ring=00D4AA&fire=00D4AA&currStreakLabel=00D4AA" alt="Streak" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=aayushguragain2-byte&show_icons=true&bg_color=0d1117&border_color=00D4AA&border_radius=4&title_color=00D4AA&icon_color=00D4AA&text_color=c9d1d9&hide_border=false" alt="Aayush Guragain GitHub Stats" />
+<img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=aayushguragain2-byte&background=0d1117&border=00D4AA&stroke=00D4AA&ring=00D4AA&fire=00D4AA&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=00D4AA&sideLabels=8b949e&dates=8b949e&hide_border=false" alt="Aayush Guragain GitHub Streak" />
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=aayushguragain2-byte&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00D4AA&line=00D4AA&point=ffffff" alt="Activity graph" />
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aayushguragain2-byte&bg_color=0d1117&color=c9d1d9&line=00D4AA&point=00D4AA&area=true&area_color=00D4AA&title_color=00D4AA&hide_border=false&custom_title=Contribution%20Activity" alt="Aayush Guragain GitHub Activity Graph" />
 
 </div>
 
 <br/>
 
-<!-- ═══════════════ CONTACT ═══════════════ -->
 ## Let's Connect
 
-If you need someone who can ship code *and* produce polished content, let's talk.
+Feel free to reach out to discuss Python, software testing, web development, or digital media production.
 
-<div align="center">
-
-[![Email](https://img.shields.io/badge/aayushguragain2@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aayushguragain2@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayush-guragain-a59761375/)
+<p>
+  <a href="mailto:aayushguragain2@gmail.com">
+    <img src="https://img.shields.io/badge/Email-aayushguragain2%40gmail.com-00D4AA?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=00D4AA" alt="Email aayushguragain2@gmail.com" />
+  </a>
+  <a href="https://www.linkedin.com/in/aayush-guragain-a59761375/">
+    <img src="https://img.shields.io/badge/LinkedIn-Aayush%20Guragain-00D4AA?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=00D4AA" alt="LinkedIn Profile" />
+  </a>
+</p>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2c5364,50:203a43,100:0f2027&section=footer&reversal=true" alt="" />
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=120&section=footer" alt="Footer Wave Banner" />
